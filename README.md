@@ -25,8 +25,8 @@ The environment is built using Ubuntu Server running in VMware Workstation.
 | Host OS | Windows 11 |
 | Virtualisation | VMware Workstation |
 | Server OS | Ubuntu Server 26.04.1 LTS |
-| CPU | 4 vCPU (planned/configured) |
-| Memory | 8 GB (planned/configured) |
+| CPU | 4 vCPU |
+| Memory | 8 GB |
 | Storage | 100 GB virtual disk |
 | Filesystem | ext4 on LVM |
 | Networking | VMware NAT |
@@ -35,7 +35,7 @@ The environment is built using Ubuntu Server running in VMware Workstation.
 ## Project Roadmap
 
 - [x] Phase 1: Linux Infrastructure Foundation
-- [ ] Phase 2: Git and GitHub
+- [x] Phase 2: Git and GitHub
 - [ ] Phase 3: Application Development
 - [ ] Phase 4: Docker
 - [ ] Phase 5: Ansible
@@ -47,7 +47,7 @@ The environment is built using Ubuntu Server running in VMware Workstation.
 
 ## Project Status
 
-Phase 1 completed. Further phases are under development.
+Phase 1 and Phase 2 completed. Phase 3 is under development.
 
 ## Disclaimer
 
